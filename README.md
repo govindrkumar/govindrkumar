@@ -1,68 +1,51 @@
-# Hi, I'm Govind 👋
+# Hi there, I'm Govind 👋
 
-I'm a student and aspiring developer interested in **Python, data analysis, computational biology, and biomedical technology**.
+🎓 **Student at [IIT Madras](https://www.iitm.ac.in/)**  
+💻 Aspiring Developer | Exploring Scientific Computing & Computational Biology
 
-I enjoy exploring how programming and scientific thinking can be combined to solve real-world problems. I'm particularly interested in understanding biological systems through computation and building practical tools at the intersection of **science and technology**.
+I'm a student interested in using programming and computational methods to understand and solve real-world problems, particularly at the intersection of **biology, technology, and data science**.
 
-## 🧠 About Me
+I'm currently building my programming foundations, exploring new technologies, and working on projects that turn ideas into practical implementations.
 
-* 🎓 Student with a strong interest in **biology, chemistry, and computer science**
-* 🐍 Working primarily with **Python** for programming and data analysis
-* 🧬 Exploring **computational biology and biomedical applications**
-* 📊 Interested in data visualization, scientific computing, and analytical problem-solving
-* 🔬 I enjoy going beyond coursework and learning concepts through independent projects
-* 🌱 Currently focused on strengthening my programming and scientific foundations
+## 🔬 Areas of Interest
 
-## 🛠️ Technical Skills
+- Computational Biology & Bioinformatics
+- Scientific Computing
+- Biomedical Technology
+- Data Analysis & Visualization
+- Artificial Intelligence & Machine Learning
 
-### Languages
+## 🛠️ Technologies & Tools
 
-* Python
-* SQL
-* HTML/CSS
+**Languages**
+- Python
+- C++
+- SQL
+- HTML & CSS
 
-### Data & Scientific Computing
+**Libraries & Tools**
+- NumPy
+- Pandas
+- Matplotlib
+- Jupyter Notebook
+- Git & GitHub
+- VS Code
 
-* Pandas
-* NumPy
-* Matplotlib
-* Jupyter Notebook
+## 📊 GitHub Statistics
 
-### Tools
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=govindrkumar&layout=compact&theme=tokyonight&langs_count=8)
 
-* Git & GitHub
-* VS Code
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=govindrkumar&show_icons=true&theme=tokyonight&hide_border=true)
 
-## 🚀 Projects & Interests
+## 🌱 Currently
 
-I'm currently working on small projects to improve my programming and data-analysis skills while exploring applications of technology in science.
+- Strengthening my programming and problem-solving skills.
+- Exploring C++ and Python through hands-on projects.
+- Learning more about data science and scientific computing.
+- Exploring the possibilities of computational biology.
 
-Areas I'm particularly interested in:
+## 🤝 Let's Connect
 
-* 🧬 Computational Biology
-* 🧪 Scientific Computing
-* 🩺 Biomedical Technology
-* 📊 Data Analysis & Visualization
-* 🤖 AI/ML for scientific and biomedical applications
+I'm always interested in learning from others, discussing ideas, and collaborating on meaningful projects.
 
-## 📚 Currently Learning
-
-* Python for data analysis
-* Data structures and programming fundamentals
-* Machine learning fundamentals
-* Computational approaches to biological problems
-
-## 🤝 Open Source & Collaboration
-
-I'm interested in contributing to open-source projects, particularly those involving **software, hardware, scientific computing, and biomedical technology**.
-
-I'm always interested in learning from other developers and collaborating on projects that combine different fields.
-
-## 📫 Connect With Me
-
-* GitHub: [@govindrkumar](https://github.com/govindrkumar)
-* X: [@govind102061246](https://x.com/govind102061246)
-
----
-
-> Building skills, exploring ideas, and turning curiosity into projects.
+**Open to learning, building, and contributing to open source.**
