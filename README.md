@@ -1,51 +1,42 @@
-# Hi there, I'm Govind 👋
+Hi there, I'm Govind Kumar Singh 👋
 
-🎓 **Student at [IIT Madras](https://www.iitm.ac.in/)**  
-💻 Aspiring Developer | Exploring Scientific Computing & Computational Biology
+🎓 BS in Data Science and Applications @ Indian Institute of Technology, Madras (IITM)
+💻 Backend & Systems Builder | Computational Biology & AI | Founder & Host, Govind Talks
+I transition complex biological, scientific, and real-world problems into fast, zero-bloat software applications. Focusing heavily on data integrity, raw SQL, and server-side architecture, I prefer building from fundamentals over relying on heavy abstractions.
 
-I'm a student interested in using programming and computational methods to understand and solve real-world problems, particularly at the intersection of **biology, technology, and data science**.
+🏆 Highlights & Proof of Work
 
-I'm currently building my programming foundations, exploring new technologies, and working on projects that turn ideas into practical implementations.
+• 🛡️ Security & Data Privacy: Responsibly identified and reported an access-control flaw affecting 8.5M+ records on a public government portal via CERT-In, leading to full data masking and remediation within 9 days.
 
-## 🔬 Areas of Interest
 
-- Computational Biology & Bioinformatics
-- Scientific Computing
-- Biomedical Technology
-- Data Analysis & Visualization
-- Artificial Intelligence & Machine Learning
+• 🚀 Shipped Projects:
+	• TinyPaste: A minimal, zero-login text-sharing web app engineered with FastAPI, Jinja2, and PostgreSQL (psycopg3), deployed on a Linux VM via Cloudflare Tunnel.
+	• EnderZ: A zero-JavaScript personal expense tracker built with FastAPI, HTMX, Tailwind CSS, DaisyUI, and PostgreSQL.
+	• DNA Sequence Analysis & Visualization Toolkit: A bioinformatics web tool built using Python, Django, and Cloud MySQL for sequence processing and visualization.
+• 🎙️ Govind Talks: Founder & host of an independent interview series documenting student journeys, education, and grassroots civic issues.
 
-## 🛠️ Technologies & Tools
+🛠️ Areas of Interest
 
-**Languages**
-- Python
-- C++
-- SQL
-- HTML & CSS
+• Backend Engineering & Hypermedia-Driven Architecture
+• Computational Biology & Bioinformatics
+• Data Engineering, Analysis & Server-Side Visualization
+• Systems Programming & Application Security
 
-**Libraries & Tools**
-- NumPy
-- Pandas
-- Matplotlib
-- Jupyter Notebook
-- Git & GitHub
-- VS Code
+🛠️ Tech Stack & Tools
 
-## 📊 GitHub Statistics
+• Languages: Python, C++, SQL, HTML5, CSS3
+• Backend & Databases: FastAPI, Django, PostgreSQL (psycopg3), MySQL, HTMX, Jinja2
+• Data & Scientific Computing: NumPy, Pandas, Matplotlib, Jupyter Notebook
+• Systems & DevOps: Linux (CLI, Server Deployment, Process Management), Gunicorn, Cloudflare Tunnels, Git & GitHub
+
+📊 GitHub Statistics
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=govindrkumar&layout=compact&theme=tokyonight&langs_count=8&hide=csv)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=govindrkumar&show_icons=true&theme=tokyonight&hide_border=true)
 
-## 🌱 Currently
+🤝 Let's Connect
 
-- Strengthening my programming and problem-solving skills.
-- Exploring C++ and Python through hands-on projects.
-- Learning more about data science and scientific computing.
-- Exploring the possibilities of computational biology.
-
-## 🤝 Let's Connect
-
-I'm always interested in learning from others, discussing ideas, and collaborating on meaningful projects.
-
-**Open to learning, building, and contributing to open source.**
+Always open to discussing Backend Engineering, Data Science, Computational Biology, or Systems Programming, and collaborating on impactful open-source projects.
+• 💼 LinkedIn: ![@govindrkumar](https://www.linkedin.com/in/govindrkumar/)
+• 📺 Podcast / Series: Govind Talks
