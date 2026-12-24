@@ -39,7 +39,7 @@ I transition complex biological, scientific, and real-world problems into fast, 
 ### 📊 GitHub Statistics
 
 <p align="left">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=govindrkumar&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=govindrkumar&layout=compact&theme=tokyonight&hide=csv,tex" alt="Top Languages" />
 
  
   <img src="https://github-stats-extended.vercel.app/api?username=govindrkumar&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
